@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego de Memoria</title>
+    <link rel="stylesheet" href="./style/style.css" />
+</head>
+
+<body>
+
+    <div id="pantalla-inicio" class="pantalla-inicio">
+        <h1 class="titulo">🧠 Pon aprueba tu memoria</h1>
+        <input type="text" id="nombreJugador" placeholder="Ingresa tu nombre" maxlength="20" />
+        <button id="btnComenzar">Comenzar</button>
+    </div>
+
+
+    <div id="game-container" class="game-container oculto">
+        <h2>¡Bienvenido, <span id="nombreDisplay"></span>!</h2>
+
+        <div class="controls">
+            <label for="nivel">Nivel:</label>
+            <select id="nivel">
+                <option value="facil">Fácil (4x2)</option>
+                <option value="intermedio">Intermedio (4x3)</option>
+                <option value="dificil">Difícil (6x3)</option>
+            </select>
+            <button id="startBtn">Iniciar Juego</button>
+        </div>
+
+        <div class="stats">
+            <p>⏱ Tiempo: <span id="tiempo">00:00</span></p>
+            <p>🔁 Intentos: <span id="intentos">0</span></p>
+        </div>
+
+        <div id="tablero" class="tablero"></div>
+
+        <div id="mensaje" class="mensaje-oculto">
+            <h2 id="titulo-mensaje"></h2>
+            <p><span id="final-intentos"></span></p>
+            <button id="reiniciar">Jugar de nuevo</button>
+        </div>
+    </div>
+
+    <audio id="sonidoPerdedor" src="sonidos/perdedor.mp3"></audio>
+    <audio id="sonidoAcierto" src="sonidos/acierto.mp3"></audio>
+    <audio id="sonidoError" src="sonidos/Error.mp3"></audio>
+    <audio id="sonidoVictoria" src="sonidos/Ganador.mp3"></audio>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
